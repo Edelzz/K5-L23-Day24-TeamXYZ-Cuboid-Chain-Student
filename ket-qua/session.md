@@ -13,7 +13,7 @@ Nhóm tự chọn bộ frame này để thực hành trong lúc chưa nhận đ�
 | Phần việc | Máy tác giả | Mã frame theo thứ tự lấy mẫu | Task ID CVAT |
 | --- | --- | --- | --- |
 | L1 | TA | `s04f56 s02f55 s05f40 s05f24 s04f24 s03f23` | Chờ tạo hoặc xác nhận task |
-| L2 | TB | `s03f58 s03f24 s03f37 s02f49 s02f07 s03f33` | Chờ tạo hoặc xác nhận task |
+| L2 | TB | `s03f58 s03f24 s03f37 s02f49 s02f07 s03f33` | `54` (`D14-DAY24-TH6057-L2-A`, máy TB) |
 | L3 | TC | `s04f04 s04f54 s02f50 s04f34 s01f37 s02f28` | Chờ tạo hoặc xác nhận task |
 | L4 | TD | `s03f29 s02f26 s05f29 s05f09 s01f53 s05f50` | Chờ tạo hoặc xác nhận task |
 
@@ -24,6 +24,8 @@ TA dùng `s04f56` và `s02f55` để thử guideline khi task thực hành L1 m�
 TA đã đối chiếu LiDAR và bảy camera ngoài CVAT trên hai frame. Ở `s04f56`, đèn hậu của sedan đỏ trong `cam03` là bằng chứng kiểm hướng đầu. Ở `s02f55`, `cam06` cho thấy lan can che phần thấp của sedan ở làn đối diện, dùng để thử quy tắc che khuất. Hộp, góc lệch và đáy sẽ được đo trong task L1.
 
 TA đã đóng gói dữ liệu L1 gồm 6 PCD và 42 ảnh camera để nhập CVAT. PointPillars cấu hình mặc định sinh 198 hộp gợi ý trên sáu frame, gồm 145 Car, 41 Cyclist và 12 Pedestrian. Ba luật mẫu gắn cờ 68 hộp để kiểm, gồm 66 cờ E2, 1 cờ E3 và 4 cờ E6. Một hộp có thể nhận nhiều cờ. Các số này dùng để ưu tiên lượt tác giả. Task ID và snapshot r0 chờ CVAT local hoạt động để nhập và xuất.
+
+TB đã tạo task L2 (Task ID `54`, `D14-DAY24-TH6057-L2-A`) trên CVAT local `2.84.0` gồm 6 PCD và 42 ảnh camera, nạp pre-label PointPillars cấu hình mặc định (229 hộp: 129 Car, 74 Cyclist, 26 Pedestrian; bỏ qua 0) và xuất `ket-qua/snapshots/r0_L2.csv`. Ba luật mẫu gắn 107 cờ trên 102 hộp duy nhất, gồm 99 cờ E2, 7 cờ E6 và 1 cờ E3 (phân bố theo frame: `s02f07`: 10, `s02f49`: 29, `s03f24`: 13, `s03f33`: 22, `s03f37`: 19, `s03f58`: 14) để ưu tiên soát ở lượt tác giả T3.
 
 ```powershell
 python scripts/session.py local/frames.txt TA TB TC TD --out ket-qua/schedule.csv
