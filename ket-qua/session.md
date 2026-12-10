@@ -50,3 +50,17 @@ python scripts/session.py local/frames.txt TA TB TC TD --round 2 --out ket-qua/s
 **L3 · K2 vòng 1.** TA khôi phục backup K1 của TD trên Task 32, Job 36, đối chiếu đủ 161 hộp theo hình học và xuất [K2 L3](snapshots/r1_L3_K2.csv) với 78 hộp trên sáu frame. Có 75 hộp giữ nguyên ID local và hình học, 3 hộp Cyclist ở `s01f37` giữ nguyên hình học nhưng được cấp ID mới, 83 hộp không còn trong K2. [Audit vòng 1](audit_log_r1.csv) ghi 55 hộp E6 đã xác minh. Bàn giao L3 sang vòng 2 còn chờ kiểm lại 28 hộp, ưu tiên `s04f04` (hộp 5301, 5307, 5315 có xe trong ảnh chiếu) và `s04f54` (hộp 5335 chiếu lên người đứng, 5337 chiếu lên người đi xe hai bánh). Cần xác định cụm LiDAR và hộp bao đúng trước khi chốt.
 
 **Ghi khi chốt v1:** mã đề xuất được duyệt, thay đổi lịch/phạm vi, tên bốn snapshot K2 và mốc commit trước QC5. [Lệnh thực hành](../ngay-24/lab-24.md)
+
+## Bàn giao của TA · Vòng 2
+
+| Lượt | Task / Job trên máy TA | Snapshot | QC sau khi xuất |
+| --- | --- | --- | --- |
+| L1 tác giả → TC | 35 / 39 | [r2_L1_T.csv](snapshots/r2_L1_T.csv) | 75 hộp, 10 cờ R_BUI |
+| L3 K1 → TD | 36 / 40 | [r2_L3_K1.csv](snapshots/r2_L3_K1.csv) | 69 hộp, 6 cờ, đã xử lý 9 E6 |
+| L4 K2 → TD (QC5) | 37 / 41 | [r2_L4_K2.csv](snapshots/r2_L4_K2.csv) | 62 hộp, 0 cờ, đã sửa 2 E8 |
+
+**L1.** Giữ 10 hộp gắn cờ E6 sau khi rà ảnh chiếu. Xe ở s04f24 có hình rõ trên hai camera. Ở s05f24 ảnh chiếu trùng khu vực có xe hai bánh và LiDAR còn cụm điểm tại hộp. Chuyển TC kiểm lại các cụm thưa hoặc bị che, ưu tiên ID 4295 ở s02f55, 4305 ở s03f23 và 4355 ở s05f24.
+
+**L3.** Bỏ 9 hộp E6 đã xác minh từ camera và LiDAR, gồm ID đầu vào 5657 và 5673. Giữ sáu cờ để TD kiểm nối. ID đầu ra 4367, 4373, 4375 ở s01f37 nằm gần cụm xe hai bánh và cây nên cần tách vật theo Top/Side. ID 4382 và 4400 có xe trong ảnh chiếu nhưng điểm thưa. ID 4414 chiếu lên đầu SUV trắng, còn cờ R_PTS do không có điểm trong hộp. Đối chiếu thêm camera và vị trí cụm điểm trước khi đổi nhãn.
+
+**L4.** Tái tạo đầu vào từ snapshot K1 của TB và dữ liệu frame trong ZIP L4 có sẵn. Bật occluded cho ID K1 4054 và 4083 theo ảnh camera. Xác minh ZIP cuối của cả ba lượt bằng đối chiếu hình học, lớp và occluded với CSV xuất từ CVAT. Các ZIP giữ trong thư mục local để chuyền riêng.

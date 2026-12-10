@@ -4,3 +4,14 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 2,L4,s05f29,4097,Car,TD,TB,2,E6,chinh,1,T,"BEV s05f29 (x=-11.84m) + cam07: hộp ma nằm liền kề #4096 trong cùng dải bụi cây lề trái đường, không có xe (R-TH6057-02)",0
 2,L4,s05f29,4107,Car,TD,TB,2,E6,chinh,1,T,"BEV s05f29 (d=44.2m, 14 pts) + cam08: cụm điểm thưa trên hàng cây/mép công trình xa lề trái, không có xe (R-TH6057-02, cờ R_BUI)",1
 2,L4,s05f29,4108,Car,TD,TB,2,E6,chinh,1,T,"BEV s05f29 (x=-19.69m) + cam07: hộp ma nằm trên hàng rào/cây ngoài lề trái, không có xe (R-TH6057-02, cờ R_BUI)",1
+2,L3,s01f37,5617,Car,TC,TA,2,E6,chinh,1,PL,cam01/cam06: thân cây và bồn hoa; BEV thấy cụm cây nối dọc mép đường.,1
+2,L3,s02f28,5635,Car,TC,TA,2,E6,chinh,1,PL,BEV bao gốc LiDAR; hai dải điểm sát xe thu dữ liệu.,1
+2,L3,s02f50,5641,Pedestrian,TC,TA,2,E6,chinh,1,PL,cam03/cam01: thân cây sát tủ kỹ thuật; BEV có cụm điểm dạng trụ.,1
+2,L3,s02f50,5644,Car,TC,TA,2,E6,chinh,1,PL,"BEV bao điểm nằm sát xe thu dữ liệu, thiếu hình dạng xe riêng.",1
+2,L3,s04f34,5656,Car,TC,TA,2,E6,chinh,1,PL,BEV bao gốc LiDAR; hai dải điểm gần trùng mẫu xe thu dữ liệu.,1
+2,L3,s04f34,5657,Car,TC,TA,2,E6,chinh,1,PL,cam03/cam01: lòng đường dưới lan can; 13 điểm LiDAR chủ yếu sát nền.,1
+2,L3,s04f54,5671,Car,TC,TA,2,E6,chinh,1,PL,BEV bao gốc LiDAR; cụm điểm sát xe thu dữ liệu.,1
+2,L3,s04f54,5672,Car,TC,TA,2,E6,chinh,1,PL,cam09: vạch làn ở tâm hộp; LiDAR trong hộp chủ yếu sát nền.,1
+2,L3,s04f54,5673,Car,TC,TA,2,E6,chinh,1,PL,cam03/cam01: sedan đỏ ở mép vùng chiếu; 32 điểm trong hộp chủ yếu sát nền.,1
+2,L4,s02f26,4054,Car,TD,TA,3,E8,nhe,1,PL,cam05 cho thấy lan can che phần dưới thân xe.,0
+2,L4,s05f09,4083,Car,TD,TA,3,E8,nhe,1,PL,cam01/cam03 cho thấy sedan bạc ở tiền cảnh che góc phải của xe đen.,0
