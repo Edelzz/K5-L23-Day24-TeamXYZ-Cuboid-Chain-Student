@@ -1,8 +1,16 @@
 # TEAM · Day 24
 
+- Tên nhóm: XYZ.
 - Mã nhóm thực hành: `TH6057`.
-- Lớp: chờ xác nhận.
+- Lớp: L2-L3.
 - Nhóm 4 người dùng mã vai TA, TB, TC và TD.
+
+| Mã vai | Thành viên |
+| --- | --- |
+| TA | Nguyễn Văn Nhất |
+| TB | Nguyễn Hữu Lộc |
+| TC | Lê Minh Thắng |
+| TD | Nguyễn Tiến Đạt |
 
 | Phần việc | Tác giả | K1 vòng 1 | K2 vòng 1 | K1 vòng 2 | K2 vòng 2 |
 | --- | --- | --- | --- | --- | --- |

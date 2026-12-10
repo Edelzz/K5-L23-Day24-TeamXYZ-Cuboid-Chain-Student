@@ -47,4 +47,6 @@ python scripts/session.py local/frames.txt TA TB TC TD --round 2 --out ket-qua/s
 
 **L4 · Bàn giao K1.** TA kiểm trên bản khôi phục Task 31, Job 35, loại 4 hộp E6 và xuất [snapshot K1](snapshots/r1_L4_K1.csv) với 99 hộp. Ca `s05f09`, ID gốc TD `9968`, giữ chiều dài 2,86 m trong K1. Ở K2, TB kiểm Top/Side để xác định cụm điểm phía sau thuộc cùng xe hay vật khác trước khi sửa chiều dài. Nếu vẫn thiếu bằng chứng, chuyển Coach phân xử.
 
+**L3 · K2 vòng 1.** TA khôi phục backup K1 của TD trên Task 32, Job 36, đối chiếu đủ 161 hộp theo hình học và xuất [K2 L3](snapshots/r1_L3_K2.csv) với 78 hộp trên sáu frame. Có 75 hộp giữ nguyên ID local và hình học, 3 hộp Cyclist ở `s01f37` giữ nguyên hình học nhưng được cấp ID mới, 83 hộp không còn trong K2. [Audit vòng 1](audit_log_r1.csv) ghi 55 hộp E6 đã xác minh. Bàn giao L3 sang vòng 2 còn chờ kiểm lại 28 hộp, ưu tiên `s04f04` (hộp 5301, 5307, 5315 có xe trong ảnh chiếu) và `s04f54` (hộp 5335 chiếu lên người đứng, 5337 chiếu lên người đi xe hai bánh). Cần xác định cụm LiDAR và hộp bao đúng trước khi chốt.
+
 **Ghi khi chốt v1:** mã đề xuất được duyệt, thay đổi lịch/phạm vi, tên bốn snapshot K2 và mốc commit trước QC5. [Lệnh thực hành](../ngay-24/lab-24.md)

@@ -101,3 +101,58 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L2,s02f07,14827,Car,TB,TD,3,E1,nang,khong,T,Ch? ph?n x? R-TH6057-03. Yaw 264? ng??c v?i h??ng suy ra t? hai h?p g?n. Cam08 ph?ng l?n cho th?y th?n xe sau b?i c?y nh?ng kh?ng ?? d?u hi?u ph?n bi?t ??u v? ?u?i. Gi? yaw c?a K1.
 1,L2,s02f49,14839,Car,TB,TD,3,E8,nhe,co,PL,B?t occluded theo R-TH6057-01. Cam01 th?y lan can ch?o qua g?c th?p ph?a tr??c c?a xe.
 1,L2,s02f49,14840,Car,TB,TD,3,E8,nhe,co,PL,B?t occluded theo R-TH6057-01. Cam09 th?y lan can ch?n ph?n th?p v? b?nh xe ph?a g?n d?i ph?n c?ch.
+1,L3,s01f37,5423,Cyclist,TC,TA,3,E6,chinh,1,PL,cam06: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s01f37,5424,Cyclist,TC,TA,3,E6,chinh,1,PL,cam05: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s01f37,5426,Cyclist,TC,TA,3,E6,chinh,1,PL,cam06: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s01f37,5427,Cyclist,TC,TA,3,E6,chinh,1,PL,cam05: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s01f37,5428,Cyclist,TC,TA,3,E6,chinh,1,PL,cam07/cam08: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s01f37,5429,Cyclist,TC,TA,3,E6,chinh,1,PL,cam06: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s01f37,5432,Cyclist,TC,TA,3,E6,chinh,1,PL,cam05: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s01f37,5433,Cyclist,TC,TA,3,E6,chinh,1,PL,cam06/cam05: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s01f37,5439,Cyclist,TC,TA,3,E6,chinh,1,PL,cam05: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s01f37,5446,Cyclist,TC,TA,3,E6,chinh,1,PL,cam06: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f28,5457,Car,TC,TA,3,E6,chinh,1,PL,cam09/cam05: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f28,5459,Car,TC,TA,3,E6,chinh,1,PL,cam09/cam05: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f28,5466,Car,TC,TA,3,E6,chinh,1,PL,cam05/cam09: vùng chiếu trùng lan can hoặc trụ phân cách; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f28,5468,Car,TC,TA,3,E6,chinh,1,PL,cam05: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f28,5470,Cyclist,TC,TA,3,E6,chinh,1,PL,cam05: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f28,5471,Cyclist,TC,TA,3,E6,chinh,1,PL,cam05: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f28,5472,Car,TC,TA,3,E6,chinh,1,PL,cam03/cam01: vùng chiếu trùng lan can hoặc trụ phân cách; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f28,5475,Cyclist,TC,TA,3,E6,chinh,1,PL,cam06: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5346,Cyclist,TC,TA,3,E6,chinh,1,PL,cam09/cam08: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5347,Car,TC,TA,3,E6,chinh,1,PL,cam05/cam06: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5348,Car,TC,TA,3,E6,chinh,1,PL,cam07: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5351,Cyclist,TC,TA,3,E6,chinh,1,PL,cam05: vùng chiếu trùng lan can hoặc trụ phân cách; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5352,Pedestrian,TC,TA,3,E6,chinh,1,PL,cam05: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5353,Pedestrian,TC,TA,3,E6,chinh,1,PL,cam07: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5354,Car,TC,TA,3,E6,chinh,1,PL,cam06/cam05: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5355,Cyclist,TC,TA,3,E6,chinh,1,PL,cam03/cam01: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5356,Cyclist,TC,TA,3,E6,chinh,1,PL,cam03/cam01: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5357,Pedestrian,TC,TA,3,E6,chinh,1,PL,cam07: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5358,Car,TC,TA,3,E6,chinh,1,PL,cam09/cam05: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5360,Pedestrian,TC,TA,3,E6,chinh,1,PL,cam07: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5361,Car,TC,TA,3,E6,chinh,1,PL,cam01/cam07: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5362,Cyclist,TC,TA,3,E6,chinh,1,PL,cam06: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5363,Pedestrian,TC,TA,3,E6,chinh,1,PL,cam08: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5364,Car,TC,TA,3,E6,chinh,1,PL,cam05/cam09: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5365,Cyclist,TC,TA,3,E6,chinh,1,PL,cam05: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5367,Cyclist,TC,TA,3,E6,chinh,1,PL,cam06: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5368,Cyclist,TC,TA,3,E6,chinh,1,PL,cam06: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5370,Cyclist,TC,TA,3,E6,chinh,1,PL,cam09/cam08: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5371,Cyclist,TC,TA,3,E6,chinh,1,PL,cam07: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5373,Car,TC,TA,3,E6,chinh,1,PL,cam09/cam08: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5376,Cyclist,TC,TA,3,E6,chinh,1,PL,cam03/cam01: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5378,Cyclist,TC,TA,3,E6,chinh,1,PL,cam05/cam09: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5380,Cyclist,TC,TA,3,E6,chinh,1,PL,cam05/cam09: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5381,Cyclist,TC,TA,3,E6,chinh,1,PL,cam05: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5382,Cyclist,TC,TA,3,E6,chinh,1,PL,cam05: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5383,Pedestrian,TC,TA,3,E6,chinh,1,PL,cam05: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5384,Car,TC,TA,3,E6,chinh,1,PL,cam05/cam06: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5386,Car,TC,TA,3,E6,chinh,1,PL,cam07: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s02f50,5387,Car,TC,TA,3,E6,chinh,1,PL,cam08: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s04f04,5311,Cyclist,TC,TA,3,E6,chinh,1,PL,cam06: vùng chiếu trùng lan can hoặc trụ phân cách; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s04f04,5312,Car,TC,TA,3,E6,chinh,1,PL,cam06: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s04f04,5317,Cyclist,TC,TA,3,E6,chinh,1,PL,cam06: vùng chiếu trùng cây hoặc bụi ven đường; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s04f04,5319,Cyclist,TC,TA,3,E6,chinh,1,PL,cam05: vùng chiếu trùng lan can hoặc trụ phân cách; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s04f34,5402,Car,TC,TA,3,E6,chinh,1,PL,cam06: vùng chiếu trùng lan can hoặc trụ phân cách; hộp có cùng hình học từ r0 và đã xóa ở K2.
+1,L3,s04f34,5406,Car,TC,TA,3,E6,chinh,1,PL,cam06/cam05: vùng chiếu trùng lan can hoặc trụ phân cách; hộp có cùng hình học từ r0 và đã xóa ở K2.
