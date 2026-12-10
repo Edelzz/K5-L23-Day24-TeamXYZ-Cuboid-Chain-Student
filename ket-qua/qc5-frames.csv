@@ -1,1 +1,5 @@
 lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
+L1,s02f55,F-01,khong_phat_hien,,,,,,"Quét toàn cảnh LiDAR + 7 camera trong 50m: đủ 8 hộp, không sót vật đủ điều kiện",TB,,Đủ điều kiện nghiệm thu frame
+L2,s02f49,F-02,khong_phat_hien,,,,,,"Quét toàn cảnh LiDAR + 7 camera trong 50m: đủ 5 xe thật, không sót E5",TC,,Frame thưa vật thể ưu tiên quét
+L3,s04f04,F-03,khong_phat_hien,,,,,,Quét toàn cảnh LiDAR + 7 camera trong 50m: không phát hiện vật bỏ sót E5,TD,,Đủ điều kiện nghiệm thu frame
+L4,s05f50,F-04,khong_phat_hien,,,,,,Quét toàn cảnh LiDAR + 7 camera trong 50m: đủ xe van Truck #4121 và xe ngược chiều #4115,TA,,Frame thưa hộp ưu tiên quét
