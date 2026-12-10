@@ -1,0 +1,42 @@
+# Hồ sơ phiên Day 24
+
+Nhóm tự chọn bộ frame này để thực hành trong lúc chưa nhận được gói từ Coach. Khi Coach cấp danh sách hoặc xác nhận dùng bộ này, cập nhật nguồn và trạng thái trước khi nộp.
+
+| Mục | Ghi nhận |
+| --- | --- |
+| Mã nhóm thực hành và lớp | `TH6057`, lớp chờ xác nhận |
+| SEED thực hành | `1159814286`, nhóm tự chọn |
+| SHA256 danh sách frame | `6c76a231ba0d5fc203b88dd9419a36280624244177649bee5fc58e192af45080` |
+| Thành viên và vai | [Phân công TA–TD](TEAM.md) |
+| Dữ liệu | Đã đọc 300 BIN LiDAR trong 5 sequence bằng bộ đọc của lab, tổng 19.598.028 điểm có giá trị hữu hạn. Tệp ảnh ở 7 góc camera khớp timestamp LiDAR. Bộ thực hành có 24 frame khác nhau, chia đều bốn phần. |
+
+| Phần việc | Máy tác giả | Mã frame theo thứ tự lấy mẫu | Task ID CVAT |
+| --- | --- | --- | --- |
+| L1 | TA | `s04f56 s02f55 s05f40 s05f24 s04f24 s03f23` | Chờ tạo hoặc xác nhận task |
+| L2 | TB | `s03f58 s03f24 s03f37 s02f49 s02f07 s03f33` | Chờ tạo hoặc xác nhận task |
+| L3 | TC | `s04f04 s04f54 s02f50 s04f34 s01f37 s02f28` | Chờ tạo hoặc xác nhận task |
+| L4 | TD | `s03f29 s02f26 s05f29 s05f09 s01f53 s05f50` | Chờ tạo hoặc xác nhận task |
+
+Nhóm lấy mẫu đều, không hoàn lại bằng `random.Random(1159814286).sample(sorted(frame_ids), 24)` trên 300 mã VF. Mỗi mã dùng chỉ số từ 0 theo tên BIN tăng dần trong mỗi sequence. Lưu thứ tự lấy mẫu trong `local/frames.txt` và tách các tệp `local/frames_L1.txt` đến `local/frames_L4.txt`. Vòng 2 dùng lại danh sách và thứ tự thành viên.
+
+TA dùng `s04f56` và `s02f55` để thử guideline khi task thực hành L1 mở được. Danh sách frame khó cho QC5 chờ Coach chỉ định.
+
+TA đã đối chiếu LiDAR và bảy camera ngoài CVAT trên hai frame. Ở `s04f56`, đèn hậu của sedan đỏ trong `cam03` là bằng chứng kiểm hướng đầu. Ở `s02f55`, `cam06` cho thấy lan can che phần thấp của sedan ở làn đối diện, dùng để thử quy tắc che khuất. Hộp, góc lệch và đáy sẽ được đo trong task L1.
+
+TA đã đóng gói dữ liệu L1 gồm 6 PCD và 42 ảnh camera để nhập CVAT. PointPillars cấu hình mặc định sinh 198 hộp gợi ý trên sáu frame, gồm 145 Car, 41 Cyclist và 12 Pedestrian. Ba luật mẫu gắn cờ 68 hộp để kiểm, gồm 66 cờ E2, 1 cờ E3 và 4 cờ E6. Một hộp có thể nhận nhiều cờ. Các số này dùng để ưu tiên lượt tác giả. Task ID và snapshot r0 chờ CVAT local hoạt động để nhập và xuất.
+
+```powershell
+python scripts/session.py local/frames.txt TA TB TC TD --out ket-qua/schedule.csv
+python scripts/session.py local/frames.txt TA TB TC TD --round 2 --out ket-qua/schedule_r2.csv
+```
+
+| Giờ | Việc và mốc bàn giao |
+| --- | --- |
+| 14:00–14:45 | TB chốt phiên, TA dẫn nhóm thử guideline trên hai frame, mỗi tác giả tạo hoặc mở task và xuất r0. |
+| 14:45–15:30 | Tác giả, K1 rồi K2 làm lần lượt, mỗi lượt 15 phút. Bấm Save và xuất CSV trước khi chuyền. TB gom nhật ký và 12 snapshot vòng 1. |
+| 15:30–16:30 | TC tích hợp ít nhất 6 luật và đo trên hai snapshot đầu vào của từng phần. TB tổng hợp lỗi và chỉ số từng người. TA trình ít nhất 3 đề xuất, ghi mã được Coach duyệt vào changelog v1. |
+| 16:30–17:10 | Giữ tác giả và frame, đổi K1/K2. Sau mỗi lượt, chạy script, xử lý cờ hoặc ghi lý do giữ. TB gom 12 snapshot vòng 2. |
+| 17:10–17:35 | TD khóa bốn bản K2 vòng 2, lấy mẫu ít nhất 60 hộp, quét ít nhất một frame mỗi phần và ghi quyết định QC5. Dùng cùng bộ K2 khi Coach đối chiếu Gold. |
+| 17:35–18:00 | Trình bày 5 slide, hoàn thiện hồ sơ và làm exit ticket cá nhân. |
+
+**Ghi khi chốt v1:** mã đề xuất được duyệt, thay đổi lịch/phạm vi, tên bốn snapshot K2 và mốc commit trước QC5. [Lệnh thực hành](../ngay-24/lab-24.md)

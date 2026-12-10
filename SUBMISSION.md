@@ -26,7 +26,7 @@ Hồ sơ trên fork Public chỉ chứa số liệu nhãn (tọa độ, kích th
 
 Nếu thiếu thời gian, Coach có thể yêu cầu trình bày 3 slide. Nhóm vẫn nộp đủ 5 slide trong `present.pdf`.
 
-Đặt các snapshot dưới `ket-qua/snapshots/`. Bản nhãn v0 là tập `r1_L<n>_K2.csv` của mọi phần việc. Bản nhãn v1 là tập `r2_L<n>_K2.csv`. Khóa tên tệp và mốc commit của v1 trước QC5, rồi dùng cùng bộ CSV khi Coach so Gold. Chép [TEAM](TEAM.md) vào hồ sơ nhóm.
+Đặt các snapshot dưới `ket-qua/snapshots/`. Bản nhãn v0 là tập `r1_L<n>_K2.csv` của mọi phần việc. Bản nhãn v1 là tập `r2_L<n>_K2.csv`. Khóa tên tệp và mốc commit của v1 trước QC5, rồi dùng cùng bộ CSV khi Coach so Gold. Điền thông tin nhóm trong [TEAM của hồ sơ nộp](ket-qua/TEAM.md).
 
 ```sh
 python -m labkit --checkpoint round-1

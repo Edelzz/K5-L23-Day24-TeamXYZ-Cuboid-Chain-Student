@@ -26,6 +26,8 @@ Sau khi clone, mở các tệp HTML bằng trình duyệt từ thư mục `docs/
 | **Làm một mình hoặc mới học** | [Bài tập bằng ảnh thật](docs/lab/nhap-mon-day-24.html) · 25–35 phút, dùng trình duyệt hoặc giấy | Chọn nhãn, ghi dấu hiệu, quyết định ba lô và tự kiểm lại |
 | **Làm thực hành CVAT theo nhóm** | [Hướng dẫn lab](docs/lab-day24.html) · [Lệnh thực hành](ngay-24/lab-24.md) · [Tự kiểm từng chặng](CHECKPOINTS.md) | Sửa nhãn 3D qua hai lượt kiểm, chạy luật và nghiệm thu cả lô |
 
+Nhóm TH6057 dùng [bảng phân công và hướng dẫn bắt đầu](ket-qua/TEAM.md) để lấy sáu frame của từng phần việc.
+
 **Làm nhóm mà chưa quen code?** Bạn có thể bắt đầu ở phần kiểm bằng mắt hoặc ghi bằng chứng vào nhật ký. Khi nhóm thử script, lấy các ca bạn đã kiểm để xem công cụ bắt đúng hay báo nhầm.
 
 **Thử ngay trên ảnh đầu trang.** Bạn sẽ gán nhãn gì cho người áo tím đang cầm tay lái? Nhìn vị trí chân và tư thế rồi mở [bài bằng ảnh thật](docs/lab/nhap-mon-day-24.html#hoi-an) để tự đối chiếu.
