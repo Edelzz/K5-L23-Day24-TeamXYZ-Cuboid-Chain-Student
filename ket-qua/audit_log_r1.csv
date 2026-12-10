@@ -32,3 +32,40 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L4,s03f29,9926,Car,TD,TA,2,E6,chinh,1,PL,Hộp chiếu lên tán cây hoặc bụi cây trong cam05/cam06. Đã loại trên Job 35.
 1,L4,s03f29,9936,Car,TD,TA,2,E6,chinh,1,PL,Hộp chiếu lên tán cây hoặc bụi cây trong cam05/cam06. Đã loại trên Job 35.
 1,L2,s02f07,14827,Car,TB,TC,2,E1,nang,0,T,"Yaw 264° ngược khoảng 180° so với 2 xe cùng làn (14819 yaw 72°, 14831 yaw 89°, lệch ngang <1,5 m); cam08 quá xa không thấy đèn hậu để xác nhận theo R-TH6057-03 nên chưa xoay, chờ phân xử"
+1,L4,s01f53,4020,Car,TD,TB,3,E1,nang,1,PL,cam01: xe đi cùng chiều -y với #4026/#4034/#4035 nhưng yaw=89.4° quay ngược 180° (R-TH6057-03)
+1,L4,s01f53,4021,Cyclist,TD,TB,3,E6,chinh,1,PL,"cam05 + BEV: cụm bụi cây bên lề đường, không phải Cyclist (R-TH6057-02)"
+1,L4,s01f53,4022,Cyclist,TD,TB,3,E6,chinh,1,PL,"cam09 + BEV: hàng cây trên vỉa hè ở 47m, không có xe đạp (R-TH6057-02)"
+1,L4,s01f53,4023,Car,TD,TB,3,E6,chinh,1,PL,"cam07: bãi xe đạp trống dựng cạnh gốc cây, không phải Car (R-TH6057-02)"
+1,L4,s01f53,4024,Car,TD,TB,3,E6,chinh,1,PL,"cam07: gốc cây sơn trắng và bụi cây trên vỉa hè, không phải Car (R-TH6057-02)"
+1,L4,s01f53,4041,Cyclist,TD,TB,3,E6,chinh,1,PL,"cam05: bụi cây ven đường ở 49m, không phải Cyclist (R-TH6057-02)"
+1,L4,s02f26,4043,Cyclist,TD,TB,3,E6,chinh,1,PL,"cam05: trụ lan can đá ven đường, không phải Cyclist (R-TH6057-02)"
+1,L4,s02f26,4044,Car,TD,TB,3,E6,chinh,1,PL,"cam09: vỉa hè và xe máy trống dựng ven đường, không phải Car (R-TH6057-02)"
+1,L4,s02f26,4045,Cyclist,TD,TB,3,E6,chinh,1,PL,"cam05: hàng rào và bụi cây trên vỉa hè, không phải Cyclist (R-TH6057-02)"
+1,L4,s02f26,4046,Cyclist,TD,TB,3,E6,chinh,1,PL,"cam05: cây và lan can trên vỉa hè, không phải Cyclist (R-TH6057-02)"
+1,L4,s02f26,4047,Cyclist,TD,TB,3,E6,chinh,1,PL,"cam05: hàng rào và bụi cây ven đường, không phải Cyclist (R-TH6057-02)"
+1,L4,s02f26,4049,Cyclist,TD,TB,3,E6,chinh,1,PL,"cam06: bụi cây ven đường, không phải Cyclist (R-TH6057-02)"
+1,L4,s02f26,4050,Pedestrian,TD,TB,3,E6,chinh,1,PL,"cam06: bụi cây phía sau nắp capo, không có Pedestrian (R-TH6057-02)"
+1,L4,s02f26,4051,Cyclist,TD,TB,3,E6,chinh,1,PL,"cam01: hàng rào và biển quảng cáo ven đường, không phải Cyclist (R-TH6057-02)"
+1,L4,s02f26,4056,Car,TD,TB,3,E1,nang,1,PL,BEV + cam09: xe ở làn ngược chiều (+x) giống #4054/#4057 hướng +y nhưng yaw=269.8° quay ngược 180° (R-TH6057-03)
+1,L4,s02f26,4060,Cyclist,TD,TB,3,E6,chinh,1,PL,"cam09: trụ nhà chờ xe buýt và cây ven đường, không phải Cyclist (R-TH6057-02)"
+1,L4,s03f29,4061,Pedestrian,TD,TB,3,E6,chinh,1,PL,"cam06: bụi cây ven đường ở 36m, không có Pedestrian (R-TH6057-02)"
+1,L4,s03f29,4062,Cyclist,TD,TB,3,E6,chinh,1,PL,"cam06: bụi cây ven đường ở 40m, không có Cyclist (R-TH6057-02)"
+1,L4,s03f29,4064,Car,TD,TB,3,E1,nang,1,PL,cam01: sedan đen phía trước đi cùng chiều -y giống #4063 nhưng yaw=85.7° quay ngược 180° (R-TH6057-03)
+1,L4,s03f29,4067,Cyclist,TD,TB,3,E6,chinh,1,PL,"cam06: bụi cây ven đường ở 37m, không có Cyclist (R-TH6057-02)"
+1,L4,s03f29,4070,Car,TD,TB,3,E6,chinh,1,PL,"cam01: hộp ma nằm trên thân xe buýt #4066, không có Car riêng biệt (R-TH6057-02)"
+1,L4,s05f09,4072,Car,TD,TB,3,E3,chinh,1,T,Kiểm BEV + cam06 theo lưu ý của TA (ID gốc 9968): cụm điểm phía sau thuộc phần đuôi bị che của cùng xe; đã nới chiều dài Car từ 2.86m lên 4.20m (R-TH6057-06)
+1,L4,s05f09,4087,Car,TD,TB,3,E6,chinh,1,PL,"cam07 + BEV: dải cây phân cách vuông góc làn xe #4080/#4086, không phải Car (R-TH6057-02)"
+1,L4,s05f29,4098,Car,TD,TB,3,E6,chinh,1,PL,"cam06: hàng cây xanh ven đường ở 43m, không phải Car (R-TH6057-02)"
+1,L4,s05f29,4101,Car,TD,TB,3,E6,chinh,1,PL,"cam01: hàng cây trên dải phân cách ở 44m, không phải Car (R-TH6057-02)"
+1,L4,s05f29,4109,Car,TD,TB,3,E6,chinh,1,PL,"cam06: bụi cây ven đường ở 35m, không phải Car (R-TH6057-02)"
+1,L4,s05f50,4110,Car,TD,TB,3,E6,chinh,1,PL,"cam07 + BEV: dải cây bên trái (x=-11.3m), không phải Car (R-TH6057-02)"
+1,L4,s05f50,4111,Car,TD,TB,3,E6,chinh,1,PL,"cam06 + BEV: hàng cây bên phải (x=+23.5m), không phải Car (R-TH6057-02)"
+1,L4,s05f50,4112,Cyclist,TD,TB,3,E6,chinh,1,PL,"cam05 + BEV: hàng cây trên dải phân cách phải (x=+19.1m), không phải Cyclist (R-TH6057-02)"
+1,L4,s05f50,4113,Car,TD,TB,3,E6,chinh,1,PL,"cam07 + BEV: dải cây và hàng rào bên trái ở 37m, không phải Car (R-TH6057-02)"
+1,L4,s05f50,4114,Cyclist,TD,TB,3,E6,chinh,1,PL,"cam05 + BEV: hàng cây bên phải (x=+19.1m), không phải Cyclist (R-TH6057-02)"
+1,L4,s05f50,4116,Car,TD,TB,3,E6,chinh,1,PL,"cam07 + BEV: dải hàng rào ngoài (x=-19.0m), không phải Car (R-TH6057-02)"
+1,L4,s05f50,4117,Car,TD,TB,3,E6,chinh,1,PL,"cam06 + BEV: bụi cây xa bên phải (x=+31.5m), không phải Car (R-TH6057-02)"
+1,L4,s05f50,4118,Car,TD,TB,3,E6,chinh,1,PL,"cam07 + BEV: cụm bụi cây sau hàng rào trái (x=-27.6m), không phải Car (R-TH6057-02)"
+1,L4,s05f50,4119,Cyclist,TD,TB,3,E6,chinh,1,PL,"cam08 + BEV: hàng rào trái ở 37m (x=-23.9m), không phải Cyclist (R-TH6057-02)"
+1,L4,s05f50,4120,Car,TD,TB,3,E6,chinh,1,PL,"cam07 + BEV: cụm bụi cây sau hàng rào trái (x=-24.2m), không phải Car (R-TH6057-02)"
+1,L4,s05f50,4121,Car,TD,TB,3,E4,chinh,1,PL,cam08: xe van chở hàng màu xanh kín thùng không cửa sổ hành khách (h=2.29m); theo R-TH6057-05 đổi lớp Car -> Truck
