@@ -13,7 +13,7 @@ Nhóm tự chọn bộ frame này để thực hành trong lúc chưa nhận đ�
 | Phần việc | Máy tác giả | Mã frame theo thứ tự lấy mẫu | Task ID CVAT |
 | --- | --- | --- | --- |
 | L1 | TA | `s04f56 s02f55 s05f40 s05f24 s04f24 s03f23` | Task 30, Job 34 |
-| L2 | TB | `s03f58 s03f24 s03f37 s02f49 s02f07 s03f33` | Chờ tạo hoặc xác nhận task |
+| L2 | TB | `s03f58 s03f24 s03f37 s02f49 s02f07 s03f33` | `54` (`D14-DAY24-TH6057-L2-A`, máy TB) |
 | L3 | TC | `s04f04 s04f54 s02f50 s04f34 s01f37 s02f28` | Chờ tạo hoặc xác nhận task |
 | L4 | TD | `s03f29 s02f26 s05f29 s05f09 s01f53 s05f50` | Chờ tạo hoặc xác nhận task |
 
@@ -26,6 +26,8 @@ TA đã đối chiếu LiDAR và bảy camera ngoài CVAT trên hai frame. Ở `
 TA đã đóng gói dữ liệu L1 gồm 6 PCD và 42 ảnh camera để nhập CVAT. PointPillars cấu hình mặc định sinh 198 hộp gợi ý trên sáu frame, gồm 145 Car, 41 Cyclist và 12 Pedestrian. Ba luật mẫu gắn cờ 68 hộp để kiểm, gồm 66 cờ E2, 1 cờ E3 và 4 cờ E6. Một hộp có thể nhận nhiều cờ.
 
 Đã xuất [r0 L1](snapshots/r0_L1.csv) với 198 hộp trước lượt tác giả. Trên Job 34, TA loại 5 hộp, chỉnh 2 hộp và bổ sung 1 hộp Bus. Lượt rà bổ sung đối chiếu ảnh camera và LiDAR theo từng hộp, rồi loại thêm 109 hộp thừa. Khi chốt lượt tác giả, TA loại thêm 10 hộp. Đã xuất [snapshot TA vòng 1](snapshots/r1_L1_T.csv) từ trạng thái Job 34 lưu lúc 16:05 ngày 10/12/2026 (UTC+7), gồm 75 hộp trên đủ sáu frame. Lượt K1 của L1 theo lịch do TB thực hiện.
+
+TB đã tạo task L2 (Task ID `54`, `D14-DAY24-TH6057-L2-A`) trên CVAT local `2.84.0` gồm 6 PCD và 42 ảnh camera, nạp pre-label PointPillars cấu hình mặc định (229 hộp: 129 Car, 74 Cyclist, 26 Pedestrian; bỏ qua 0) và xuất `ket-qua/snapshots/r0_L2.csv`. Ba luật mẫu gắn 107 cờ trên 102 hộp duy nhất, gồm 99 cờ E2, 7 cờ E6 và 1 cờ E3 (phân bố theo frame: `s02f07`: 10, `s02f49`: 29, `s03f24`: 13, `s03f33`: 22, `s03f37`: 19, `s03f58`: 14) để ưu tiên soát ở lượt tác giả T3.
 
 ```powershell
 python scripts/session.py local/frames.txt TA TB TC TD --out ket-qua/schedule.csv
