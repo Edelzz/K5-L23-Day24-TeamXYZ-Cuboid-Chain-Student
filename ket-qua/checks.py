@@ -88,6 +88,9 @@ CENTER_OUT_FRAC = 0.20  # E7 lech tam: >20% diem vat (vung noi 1 m) nam ngoai ho
 CENTER_MIN_PTS = 20
 GHOST_LOW_FRAC = 0.80   # E6 hop ma: >80% diem trong hop sat day hop
 REVERSE_RADIUS = 12.0   # E1 nguoc dau: so voi xe cung lan trong 12 m
+BUI_AROUND = 0.5        # E6 bui cay/hang rao: diem vat the sat quanh hop / diem trong hop
+BUI_ABOVE = 0.3         # E6 tan cay: diem ngay tren nap hop / diem trong hop
+BUI_MAX_INSIDE = 300    # hop qua nhieu diem thi la vat that, bo qua
 
 
 def _corners(box):
@@ -168,7 +171,8 @@ def other_max_len(ctx):
     return max((b["l"] for b in ctx.boxes), default=0.0)
 
 
-def rule_truc(box, ctx):
+def thu_truc(box, ctx):
+    # DA TAT sau do vong 1: 19 co, 0 khop audit (xe chi quet 2 mat -> truc PCA lech).
     # Xe dai: truc chinh cua cum diem (PCA tren mat phang) lech yaw > 30 do.
     if box["cls"] not in ("Car", "Truck", "Bus"):
         return []
@@ -183,7 +187,8 @@ def rule_truc(box, ctx):
     return ["E1"] if math.degrees(_angle_diff(axis, box["yaw"], math.pi)) > AXIS_DEG else []
 
 
-def rule_tam(box, ctx):
+def thu_tam(box, ctx):
+    # DA TAT sau do vong 1: 107 co, 0 khop audit (diem xe ben canh, cot, cay roi vao vung noi 1 m).
     # Nhieu diem cua vat nam sat ngoai hop: hop lech tam hoac qua nho.
     pts, u, v = _object_points(box, ctx, 1.0)
     if len(pts) < CENTER_MIN_PTS:
@@ -313,3 +318,30 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+def rule_bui(box, ctx):
+    # Hop ma tren bui cay, hang rao, tan cay (E6 hay gap nhat o vong 1: 36/70 dong audit).
+    # Xe that dung rieng tren mat duong: quanh hop gan nhu trong, tren nap hop khong co diem.
+    # Bui cay/hang rao lien tuc: diem tran ra vung noi 1 m quanh hop hoac co tan cay phia tren.
+    pts = ctx.points
+    z = pts[:, 2]
+    u, v = ctx.footprint(box)
+    ground = ctx.ground_z(box)
+    floor = (ground if ground is not None else box["z"] - box["h"] / 2) + 0.3
+    top = box["z"] + box["h"] / 2
+    in_fp = (u <= box["l"] / 2) & (v <= box["w"] / 2)
+    inside = int(np.count_nonzero(in_fp & (z > floor) & (z <= top)))
+    if inside >= BUI_MAX_INSIDE:
+        return []
+    other = np.zeros(len(pts), dtype=bool)
+    for o in ctx.neighbors(box, box["l"] + 8):
+        ou, ov = ctx.footprint(o)
+        other |= ((ou <= o["l"] / 2 + 0.2) & (ov <= o["w"] / 2 + 0.2)
+                  & (np.abs(z - o["z"]) <= o["h"] / 2 + 0.2))
+    ring = (u <= box["l"] / 2 + 1) & (v <= box["w"] / 2 + 1) & ~in_fp & ~other
+    around = int(np.count_nonzero(ring & (z > floor) & (z <= top + 0.5)))
+    above = int(np.count_nonzero(in_fp & (z > top) & (z < top + 3)))
+    if around / (inside + 1) > BUI_AROUND or above / (inside + 1) > BUI_ABOVE:
+        return ["E6"]
+    return []
