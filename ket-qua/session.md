@@ -15,7 +15,7 @@ Nhóm tự chọn bộ frame này để thực hành trong lúc chưa nhận đ�
 | L1 | TA | `s04f56 s02f55 s05f40 s05f24 s04f24 s03f23` | Task 30, Job 34 |
 | L2 | TB | `s03f58 s03f24 s03f37 s02f49 s02f07 s03f33` | `54` (`D14-DAY24-TH6057-L2-A`, máy TB) |
 | L3 | TC | `s04f04 s04f54 s02f50 s04f34 s01f37 s02f28` | Chờ tạo hoặc xác nhận task |
-| L4 | TD | `s03f29 s02f26 s05f29 s05f09 s01f53 s05f50` | Chờ tạo hoặc xác nhận task |
+| L4 | TD | `s03f29 s02f26 s05f29 s05f09 s01f53 s05f50` | Task `34`, Job `34` trên máy TD (`D14-DAY24-TH6057-L4-A`) |
 
 Nhóm lấy mẫu đều, không hoàn lại bằng `random.Random(1159814286).sample(sorted(frame_ids), 24)` trên 300 mã VF. Mỗi mã dùng chỉ số từ 0 theo tên BIN tăng dần trong mỗi sequence. Lưu thứ tự lấy mẫu trong `local/frames.txt` và tách các tệp `local/frames_L1.txt` đến `local/frames_L4.txt`. Vòng 2 dùng lại danh sách và thứ tự thành viên.
 
@@ -42,5 +42,7 @@ python scripts/session.py local/frames.txt TA TB TC TD --round 2 --out ket-qua/s
 | 16:30–17:10 | Giữ tác giả và frame, đổi K1/K2. Sau mỗi lượt, chạy script, xử lý cờ hoặc ghi lý do giữ. TB gom 12 snapshot vòng 2. |
 | 17:10–17:35 | TD khóa bốn bản K2 vòng 2, lấy mẫu ít nhất 60 hộp, quét ít nhất một frame mỗi phần và ghi quyết định QC5. Dùng cùng bộ K2 khi Coach đối chiếu Gold. |
 | 17:35–18:00 | Trình bày 5 slide, hoàn thiện hồ sơ và làm exit ticket cá nhân. |
+
+**L4 · Lượt tác giả.** Task 34 có đủ sáu frame và bảy ảnh camera mỗi frame. Bản r0 có 203 hộp PointPillars. Lượt tác giả xóa tổng cộng 101 hộp và bổ sung xe buýt ở `s03f29`. Lần rà cuối dùng các frame liền kề và ảnh chiếu LiDAR theo khoảng cách, xóa 6 hộp và chỉnh 5 hộp. Snapshot cập nhật có 103 hộp. Script mẫu còn cờ E3 ở hộp `9968`, frame `s05f09`. Đáy đã được chỉnh theo mặt đường LiDAR. Chiều dài còn chờ phân xử vì sedan gần che cụm điểm phía sau trong ảnh camera. [Bản r0](snapshots/r0_L4.csv) · [Snapshot sau lượt tác giả](snapshots/r1_L4_T.csv)
 
 **Ghi khi chốt v1:** mã đề xuất được duyệt, thay đổi lịch/phạm vi, tên bốn snapshot K2 và mốc commit trước QC5. [Lệnh thực hành](../ngay-24/lab-24.md)
