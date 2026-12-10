@@ -1,1 +1,6 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L4,s05f29,4095,Car,TD,TB,2,E6,chinh,1,T,"BEV s05f29 (x=-19.99m) + cam08: hộp ma nằm trên hàng rào/dải cây ngoài lề trái, không có xe (R-TH6057-02, cờ R_BUI)",1
+2,L4,s05f29,4096,Car,TD,TB,2,E6,chinh,1,T,"BEV s05f29 (x=-11.87m) + cam07: hộp ma nằm trọn trong dải bụi cây sát lề trái đường, không có xe (R-TH6057-02, cờ R_BUI)",1
+2,L4,s05f29,4097,Car,TD,TB,2,E6,chinh,1,T,"BEV s05f29 (x=-11.84m) + cam07: hộp ma nằm liền kề #4096 trong cùng dải bụi cây lề trái đường, không có xe (R-TH6057-02)",0
+2,L4,s05f29,4107,Car,TD,TB,2,E6,chinh,1,T,"BEV s05f29 (d=44.2m, 14 pts) + cam08: cụm điểm thưa trên hàng cây/mép công trình xa lề trái, không có xe (R-TH6057-02, cờ R_BUI)",1
+2,L4,s05f29,4108,Car,TD,TB,2,E6,chinh,1,T,"BEV s05f29 (x=-19.69m) + cam07: hộp ma nằm trên hàng rào/cây ngoài lề trái, không có xe (R-TH6057-02, cờ R_BUI)",1
