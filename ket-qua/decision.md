@@ -20,4 +20,4 @@
 ## 2. Căn cứ quyết định (theo thứ tự điều kiện QC 5)
 
 1. **Điều kiện 1 (Phạm vi / phiên bản lô — HOLD):** Bộ 24 frame thực hành (`SEED 1159814286`) là bộ nhóm tự lấy mẫu, chưa có danh sách **6 frame khó do Coach chỉ định** và 3 đề xuất trong `cr_form.csv` đang ở trạng thái chờ Coach duyệt chính thức. Theo đúng thứ tự áp dụng của khuôn QC 5, khi phạm vi/danh sách frame khó của Coach chưa xác minh chính thức, nhóm ký **Hold** thay vì Release.
-2. **Chất lượng kỹ thuật trên mẫu 60 hộp và 4 frame quét:** Đạt **0 lỗi nặng**, **0/60 lỗi chính (`0,0%` ≤ 5%)** và **0/4 frame sót E5**. Khi Coach xác nhận phạm vi chính thức và bổ sung danh sách frame khó (nếu khác), lô v1 đủ điều kiện chuyển thẳng sang **Release**.
+2. **Chất lượng kỹ thuật trên mẫu 60 hộp và 4 frame quét:** Đạt **0 lỗi nặng**, **0/60 lỗi chính (`0,0%` ≤ 5%)** và **0/4 frame sót E5**. Khi Coach xác nhận phạm vi và danh sách frame khó, nhóm đối chiếu lại với phạm vi đã kiểm. Nếu phạm vi thay đổi, quét bổ sung trước khi quyết định Release.

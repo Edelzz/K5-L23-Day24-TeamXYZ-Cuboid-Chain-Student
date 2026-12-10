@@ -1,61 +1,51 @@
-# Báo cáo script · Vòng 1 · Nhóm TH6057
+# Báo cáo script · Nhóm XYZ (TH6057)
 
-Người phụ trách: TC. Script: `ket-qua/checks.py`. Nhật ký: `ket-qua/audit_log_r1.csv` (commit `9758fea`).
+TC phụ trách 7 luật trong `checks.py`. Số đo dùng hai snapshot trước lượt kiểm cho mỗi phần việc. Audit lượt 2 đối chiếu với bản tác giả T, audit lượt 3 đối chiếu với K1. Mỗi vòng chạy đủ 8 snapshot của L1–L4.
 
-## Phạm vi đo
+## Kết quả theo vòng
 
-- Đo bằng `scripts/script_eval.py` trên snapshot trước lượt kiểm: dòng audit lượt 2 so với `_T`, lượt 3 so với `_K1`.
-- **Số đo tạm, chưa có L3**: lúc đo chưa có `r1_L3_K1.csv`, nên dùng lịch tạm bỏ dòng L3 (`local/schedule_tam.csv`). Có đủ L3 thì chạy lại bằng `ket-qua/schedule.csv` và cập nhật bảng.
-- Snapshot đã chạy: `r1_L1_T`, `r1_L1_K1`, `r1_L2_T`, `r1_L2_K1`, `r1_L4_T`, `r1_L4_K1`. Số dòng audit đối chiếu được: 70. Ngoài mẫu: 0.
+| Vòng | Audit đối chiếu | Audit ngoài mẫu | Cờ duy nhất | Khớp | Recall | Precision cận dưới |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | 157 | 0 | 359 | 87 | 87/157 = 55,4% | 87/359 = 24,2% |
+| 2 | 16 | 0 | 59 | 13 | 13/16 = 81,2% | 13/59 = 22,0% |
+
+Cờ được gộp theo snapshot, frame, hộp và mã lỗi trong bảng tổng. Bảng theo luật có thể đếm cùng một hộp ở nhiều luật. Precision là cận dưới vì các cờ ngoài audit vẫn cần đối chiếu camera và LiDAR.
+
+## Kết quả theo mã lỗi
+
+| Vòng | Mã | Audit | Cờ | Khớp | Recall | Precision cận dưới |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| 1 | E1 | 9 | 2 | 2 | 2/9 = 22,2% | 2/2 = 100,0% |
+| 1 | E2 | 10 | 133 | 10 | 10/10 = 100,0% | 10/133 = 7,5% |
+| 1 | E3 | 1 | 2 | 1 | 1/1 = 100,0% | 1/2 = 50,0% |
+| 1 | E4 | 6 | 0 | 0 | 0/6 = 0,0% | — |
+| 1 | E6 | 111 | 222 | 74 | 74/111 = 66,7% | 74/222 = 33,3% |
+| 1 | E8 | 20 | 0 | 0 | 0/20 = 0,0% | — |
+| 2 | E6 | 14 | 59 | 13 | 13/14 = 92,9% | 13/59 = 22,0% |
+| 2 | E8 | 2 | 0 | 0 | 0/2 = 0,0% | — |
+
+## Kết quả theo luật
+
+| Luật | Cờ V1 | Khớp V1 | Cờ V2 | Khớp V2 |
+| --- | ---: | ---: | ---: | ---: |
+| R_DAY | 133 | 10 | 0 | 0 |
+| R_SIZE | 2 | 1 | 0 | 0 |
+| R_PTS | 8 | 2 | 2 | 0 |
+| R_NGUOC | 2 | 2 | 0 | 0 |
+| R_OVERLAP | 0 | 0 | 0 | 0 |
+| R_MA | 1 | 1 | 2 | 2 |
+| R_BUI | 216 | 74 | 57 | 13 |
+
+Vòng 1, R_DAY bắt 10/10 lỗi đáy đã ghi và R_BUI khớp 74 dòng audit. Vòng 2, các luật E6 bắt 13/14 lỗi hộp ma. Hai lỗi E8 được xác nhận bằng ảnh camera.
+
+## Tái lập số đo
 
 ```powershell
-.\.venv\Scripts\python.exe scripts/script_eval.py ket-qua/checks.py ket-qua/audit_log_r1.csv --snapshots ket-qua/snapshots --schedule local/schedule_tam.csv --data-vf D:\Datasets\VF_data\Data-VF --round 1 --flags-out local/flags_eval_r1.csv --out local/script_eval_r1.json
+python -X utf8 scripts/script_eval.py ket-qua/checks.py ket-qua/audit_log_r1.csv --snapshots ket-qua/snapshots --schedule ket-qua/schedule.csv --data-vf D:/Datasets/VF_data/Data-VF --round 1
+python -X utf8 scripts/script_eval.py ket-qua/checks.py ket-qua/audit_log_r2.csv --snapshots ket-qua/snapshots --schedule ket-qua/schedule_r2.csv --data-vf D:/Datasets/VF_data/Data-VF --round 2
 ```
 
-## Kết quả tổng
-
-| Bản checks.py | Cờ | Khớp audit | Recall | Precision (cận dưới) |
-| --- | ---: | ---: | ---: | ---: |
-| v0: 3 luật mẫu + 5 luật mới (R_TAM, R_TRUC, R_OVERLAP, R_MA, R_NGUOC) | 140 | 12 | 12/70 = 0,171 | 12/140 = 0,086 |
-| **v1: tắt R_TAM, R_TRUC; thêm R_BUI** | **103** | **38** | **38/70 = 0,543** | **38/103 = 0,369** |
-
-Precision ở trên là cận dưới, vì người kiểm cũng bỏ sót. Có 27 cờ R_BUI trên `r1_L4_T` không khớp dòng audit lượt 2. Đối chiếu toạ độ thì **23/27 hộp đó chính là hộp ma mà K1 bỏ lọt, K2 mới ghi E6 trên `r1_L4_K1`** (ID đổi sau khi khôi phục task). Cộng thêm 1 cờ R_NGUOC trên `r1_L2_K1`, cũng là hộp 14827 đã ghi ở lượt 2. Nếu tính các cờ này là đúng, precision ước tính 62/103 = 0,60. Bảng chính vẫn giữ số cận dưới 0,369.
-
-## Theo mã lỗi (bản v1)
-
-| Mã | Audit | Cờ | Khớp | Recall | Precision |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| E1 hướng | 8 | 2 | 1 | 1/8 = 0,125 | 1/2 = 0,50 |
-| E2 đáy | 10 | 10 | 10 | 10/10 = 1,00 | 10/10 = 1,00 |
-| E3 kích thước | 1 | 2 | 1 | 1/1 = 1,00 | 1/2 = 0,50 |
-| E4 lớp | 5 | 0 | 0 | 0/5 = 0 | null (0 cờ) |
-| E6 hộp ma | 36 | 89 | 26 | 26/36 = 0,722 | 26/89 = 0,292 |
-| E8 che khuất | 10 | 0 | 0 | 0/10 = 0 | null (0 cờ) |
-
-`null` nghĩa là mẫu số bằng 0: không có luật nào gắn mã đó (E4, E8). Script chưa có luật cho sai lớp và thuộc tính che khuất, vì hai lỗi này cần ảnh camera.
-
-## Theo luật (bản v1, 7 luật)
-
-| Luật | Mã | Ý tưởng | Cờ | Khớp | Precision |
-| --- | --- | --- | ---: | ---: | ---: |
-| R_DAY (mẫu) | E2 | Đáy hộp lệch mặt đất > 0,3 m | 10 | 10 | 1,00 |
-| R_SIZE (mẫu) | E3 | Kích thước ngoài Bảng 4.3 ± 15% | 2 | 1 | 0,50 |
-| R_PTS (mẫu) | E6 | < 5 điểm trong hộp | 0 | 0 | null |
-| R_NGUOC (mới) | E1 | Ngược 180° so với đa số xe cùng làn trong 12 m | 2 | 1 | 0,50 |
-| R_OVERLAP (mới) | E6 | Hai hộp chồng BEV-IoU > 0,3, cờ hộp ít điểm hơn | 0 | 0 | null |
-| R_MA (mới) | E6 | > 80% điểm trong hộp sát đáy (mặt đường, vỉa hè) | 0 | 0 | null |
-| **R_BUI (mới, sau đo)** | E6 | Điểm tràn ra vùng nới 1 m quanh hộp > 0,5 lần số điểm trong hộp, hoặc tán cây trên nắp > 0,3 lần; bỏ qua hộp ≥ 300 điểm | 89 | 26 | 0,292 |
-
-Luật đã tắt sau khi đo (vẫn giữ trong file với tên `thu_tam`, `thu_truc`):
-
-| Luật | Cờ | Khớp | Lý do tắt |
-| --- | ---: | ---: | --- |
-| R_TAM (E7 lệch tâm) | 107 | 0 | Điểm của xe bên cạnh, cột, cây rơi vào vùng nới 1 m. Audit vòng 1 không có dòng E7 nào. |
-| R_TRUC (E1 lệch trục) | 19 | 0 | Xe chỉ quét được 2 mặt hoặc bị che, nên trục PCA lệch. Ví dụ: L3 `s04f04` hộp score 0,94 khớp camera, L2 `s03f58` hộp 5524 bị xe trước che. |
-
-Cách chọn ngưỡng R_BUI: tính hai tỉ số trên 6 snapshot rồi thử 20 cặp ngưỡng. Cặp 0,5/0,3 cho 79 cờ, bắt 24/36 dòng E6. Tăng lên 1,0/0,5 còn 56 cờ nhưng chỉ bắt 16/36.
-
-## Ví dụ cờ đúng (dữ liệu thật)
+## Ví dụ rà cờ từ sprint
 
 1. **R_DAY** `r1_L1_T` s03f23 #3871: đáy lệch −0,49 m. K1 ghi E2 và dời hộp về ground_z = −1,32 m.
 2. **R_BUI** `r1_L4_K1` s01f53 #4023: hộp Car trên bãi xe đạp trống cạnh gốc cây (cam07). K2 xoá, E6.
@@ -71,9 +61,3 @@ Các cờ còn lại chưa khớp audit sẽ được mở bằng `scripts/bev_v
 ## Ca tự tạo minh hoạ luật
 
 `local/thu_checks_tc.py` dựng cảnh giả gồm mặt đất và 5 cụm xe, không cần VF. Kết quả: hộp 2 ngược đầu → R_NGUOC, hộp 6 chồng hộp 1 → R_OVERLAP, hộp 7 trên mặt đường trống → R_PTS, hộp 8 trên vỉa hè thấp → R_MA. Hai hộp đúng (1, 3) không bị cờ. Các ca này chỉ để minh hoạ luật, không tính vào số đo.
-
-## Dùng ở vòng 2 (cổng QC)
-
-- Chạy `checks.py` trên snapshot vừa xuất ở mỗi lượt trước khi chuyền, xử lý hoặc ghi lý do giữ từng cờ.
-- R_DAY và R_BUI là hai luật nên tin nhất: E2 bắt 10/10, E6 bắt 26/36.
-- Cờ R_BUI trên hộp có người lái xe máy hoặc xe đạp: kiểm lớp (E4) trước khi xoá hộp.
