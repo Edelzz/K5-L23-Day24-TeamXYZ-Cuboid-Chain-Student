@@ -10,7 +10,7 @@
 | --- | --- | --- | ---: | ---: | --- |
 | **TB** | L2 (50 hộp) | Số cờ 7 luật `checks.py` (bản mới có `R_BUI`) trên bản tác giả (`cờ / 10 hộp`) | `0,20` (`1/50`) | `0,00` (`0/50`) | Chạy cổng QC `checks.py` (7 luật) trước khi Save `r2_L2_T.csv`; xác minh & xử lý dứt điểm ca ngược hướng `#14827` (`R_NGUOC`, `s02f07`) để đạt `0` cờ. |
 | **TA** | L1 (75 hộp) | Số lỗi audit xác nhận từ K1 trên bản tác giả (`lỗi / 10 hộp`) | `3,73` (`28/75`, gồm 10 E2, 10 E8, 4 E1, 4 E4) | `1,00` *(chờ TA xác nhận)* | Kiểm đáy `z − h/2` với `ground_z`, bật `occluded=1` cho xe bị lan can/xe khác che, kiểm hướng đầu và phân loại xe máy/van chở hàng bằng camera. |
-| **TC** | L3 (179 hộp) | *Chờ số liệu sau K1/K2 L3* (`lỗi / 10 hộp`) | *Chờ K1/K2* | *Chờ TC chốt* | *Chờ TC điền sau khi có kết quả kiểm L3.* |
+| **TC** | L3 (179 hộp) | Số cờ 7 luật `checks.py` trên bản tác giả (`cờ / 10 hộp`), cùng định nghĩa với TB | `7,71` (`138/179`: 66 `R_DAY` E2, 67 `R_BUI` E6, 4 `R_PTS`, 1 `R_MA`) | `0,50` (`≤ 4/78` hộp đầu vào `r1_L3_K2`) | Chạy cổng QC `checks.py` trước khi Save `r2_L3_T.csv`; hạ nguyên hộp ở view Side cho mọi cờ `R_DAY` (đáy lệch > 0,3 m); mở camera cho từng cờ `R_BUI`, xoá hộp ma trên bụi cây/hàng rào hoặc ghi lý do giữ. |
 | **TD** | L4 (103 hộp) | *Chờ số liệu sau K1/K2 L4* (`lỗi / 10 hộp`) | *Chờ K1/K2* | *Chờ TD chốt* | *Chờ TD điền sau khi có kết quả kiểm L4.* |
 
 ## 2. Chi tiết phần tự đánh giá của TB (đã chốt trước Vòng 2)

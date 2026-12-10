@@ -316,9 +316,6 @@ def main():
     print(json.dumps(summary, ensure_ascii=False), file=sys.stderr)
 
 
-if __name__ == "__main__":
-    main()
-
 
 def rule_bui(box, ctx):
     # Hop ma tren bui cay, hang rao, tan cay (E6 hay gap nhat o vong 1: 36/70 dong audit).
@@ -345,3 +342,7 @@ def rule_bui(box, ctx):
     if around / (inside + 1) > BUI_AROUND or above / (inside + 1) > BUI_ABOVE:
         return ["E6"]
     return []
+
+
+if __name__ == "__main__":
+    main()
