@@ -1,1 +1,29 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s02f55,3820,Car,TA,TB,2,E2,chinh,1,PL,Đáy hộp lệch mặt đường +0.35m vượt ngưỡng 0.30m (R-TH6057-04); đã dời nguyên hộp về ground_z=-2.00m
+1,L1,s02f55,3820,Car,TA,TB,2,E8,nhe,1,T,cam09: lan can giữa đường che phần thấp thân xe (R-TH6057-01)
+1,L1,s02f55,3825,Car,TA,TB,2,E1,nang,1,PL,Làn ngược chiều hướng +y giống 3820/3822/3824 nhưng yaw=283.1° quay ngược 180° (BEV + cam01)
+1,L1,s02f55,3850,Car,TA,TB,2,E8,nhe,1,T,cam09: bị xe Audi trắng #3823 phía trước che phần lớn thân xe (R-TH6057-01)
+1,L1,s03f23,3871,Car,TA,TB,2,E2,chinh,1,PL,Đáy hộp lệch mặt đường -0.49m vượt ngưỡng 0.30m (R-TH6057-04); đã dời nguyên hộp về ground_z=-1.32m
+1,L1,s03f23,3871,Car,TA,TB,2,E8,nhe,1,T,cam05: dải cây phân cách che phần thấp thân xe (R-TH6057-01)
+1,L1,s03f23,3872,Car,TA,TB,2,E2,chinh,1,PL,Đáy hộp lệch mặt đường +0.31m vượt ngưỡng 0.30m (R-TH6057-04); đã dời nguyên hộp về ground_z=-2.20m
+1,L1,s03f23,3874,Car,TA,TB,2,E2,chinh,1,PL,Đáy hộp lệch mặt đường +0.37m vượt ngưỡng 0.30m (R-TH6057-04); đã dời nguyên hộp về ground_z=-1.29m
+1,L1,s03f23,3874,Car,TA,TB,2,E8,nhe,1,T,cam08: hàng rào trắng che phần bánh và gầm xe (R-TH6057-01)
+1,L1,s03f23,3877,Car,TA,TB,2,E2,chinh,1,PL,Đáy hộp lệch mặt đường +0.36m vượt ngưỡng 0.30m (R-TH6057-04); đã dời nguyên hộp về ground_z=-1.29m
+1,L1,s03f23,3877,Car,TA,TB,2,E8,nhe,1,T,cam08: hàng rào trắng che phần bánh và gầm xe (R-TH6057-01)
+1,L1,s03f23,3882,Car,TA,TB,2,E2,chinh,1,PL,Đáy hộp lệch mặt đường +0.48m vượt ngưỡng 0.30m (R-TH6057-04); đã dời nguyên hộp về ground_z=-2.73m
+1,L1,s04f24,3904,Car,TA,TB,2,E2,chinh,1,PL,Đáy hộp lệch mặt đường +0.32m vượt ngưỡng 0.30m (R-TH6057-04); đã dời nguyên hộp về ground_z=-1.73m
+1,L1,s04f24,3917,Car,TA,TB,2,E8,nhe,1,T,cam09: bị người đi xe máy phía trước che một phần đầu xe (R-TH6057-01)
+1,L1,s04f24,3927,Car,TA,TB,2,E1,nang,1,PL,cam05 cho thấy SUV trắng quay đầu sang phải nhưng mặt trước cuboid chỉ về đuôi trái (yaw=142.4° -> 322.4°)
+1,L1,s05f24,3954,Car,TA,TB,2,E4,chinh,1,PL,"cam06 cho thấy xe ba gác/xe máy điện 2-3 bánh có người lái, không phải Car; thu gọn kích thước Cyclist"
+1,L1,s05f24,3957,Car,TA,TB,2,E8,nhe,1,T,cam01: bị xe #3949 phía trước che gần hết thân xe (R-TH6057-01)
+1,L1,s05f24,3960,Car,TA,TB,2,E4,chinh,1,PL,"cam07 cho thấy xe máy có người lái trên làn phải, không phải Car; thu gọn kích thước Cyclist"
+1,L1,s05f24,3961,Car,TA,TB,2,E2,chinh,1,PL,Đáy hộp lệch mặt đường -0.33m vượt ngưỡng 0.30m (R-TH6057-04); đã dời nguyên hộp về ground_z=-1.85m
+1,L1,s05f24,3964,Cyclist,TA,TB,2,E1,nang,1,PL,cam08 cho thấy xe máy hướng sang trái nhưng mũi tên cuboid quay ngược 180° (yaw=26.1° -> 206.1°)
+1,L1,s05f24,3968,Car,TA,TB,2,E4,chinh,1,PL,"cam06 cho thấy xe máy có người lái trong làn xe hai bánh, không phải Car; thu gọn kích thước Cyclist"
+1,L1,s05f24,3982,Cyclist,TA,TB,2,E2,chinh,1,PL,Đáy hộp lệch mặt đường -0.40m vượt ngưỡng 0.30m (R-TH6057-04); đã dời nguyên hộp về ground_z=-1.87m
+1,L1,s05f40,3984,Car,TA,TB,2,E8,nhe,1,T,cam05: bị hàng cây đỏ trên dải phân cách che thân xe (R-TH6057-01)
+1,L1,s05f40,3987,Car,TA,TB,2,E8,nhe,1,T,cam01: bị xe buýt #4018 và xe #3988 che một phần (R-TH6057-01)
+1,L1,s05f40,3988,Car,TA,TB,2,E8,nhe,1,T,cam01: bị xe buýt #4018 che một phần bên trái (R-TH6057-01)
+1,L1,s05f40,4017,Car,TA,TB,2,E2,chinh,1,PL,Đáy hộp lệch mặt đường +0.44m vượt ngưỡng 0.30m (R-TH6057-04); đã dời nguyên hộp về ground_z=-1.71m
+1,L1,s05f40,4017,Car,TA,TB,2,E1,nang,1,PL,cam01 thấy rõ cửa hậu và đèn hậu xe van xanh cùng chiều -y nhưng yaw=94.1° quay ngược 180°
+1,L1,s05f40,4017,Car,TA,TB,2,E4,chinh,1,PL,cam01 cho thấy xe van chở hàng kín cửa không cửa sổ hành khách; theo R-TH6057-05 xếp lớp Truck
