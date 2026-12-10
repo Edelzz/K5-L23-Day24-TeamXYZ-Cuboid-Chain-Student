@@ -18,7 +18,20 @@
 | Sprint script và canh giờ | TC | `checks.py`, `script_report.md` |
 | Nghiệm thu QC5 | TD | `qc5.csv`, `qc5-frames.csv`, `decision.md` hoặc `qc5.pdf` |
 
-Tác giả giữ task trên máy của mình. K1 rồi K2 sang máy đó để kiểm và xuất snapshot. Mỗi người ghi một việc đã làm và một thay đổi sẽ thử ở vòng 2 trong báo cáo thành viên.
+Mỗi thành viên chỉ truy cập CVAT local trên máy mình. Nhóm cần Coach xác nhận phương án chuyền bằng backup bên dưới trước khi dùng các lượt kiểm đó cho bài nộp. Mỗi người ghi một việc đã làm và một thay đổi sẽ thử ở vòng 2 trong báo cáo thành viên.
+
+## Bàn giao khi mỗi người dùng CVAT local riêng
+
+1. Người kết thúc lượt bấm **Save**, xuất snapshot đúng tên theo lịch và dùng **Backup task** để tải ZIP đầy đủ từ đúng trạng thái vừa lưu. Gửi ZIP qua kênh riêng của nhóm. Commit CSV nhãn và audit vào `ket-qua/`.
+2. Người nhận khôi phục ZIP thành một task riêng trên CVAT local, đặt tên theo phần việc và lượt. Kiểm đúng sáu mã frame, camera, số hộp và hình học so với CSV đầu vào rồi mới sửa. Ghi Task ID và Job ID theo từng máy trong `session.md`.
+3. Xuất CSV kiểm tra ngay sau khi khôi phục. Nếu CVAT cấp ID mới, lập bảng đối chiếu **frame + lớp + tọa độ, kích thước và yaw** giữa CSV đầu vào và CSV kiểm tra. Khi có nhiều hộp trùng nhau, xác minh thủ công. Ghi `box_id` theo **snapshot đầu vào mà audit tham chiếu**, dùng bảng đối chiếu để tìm hộp trên task local. Với vật bị thiếu chưa có hộp ở bản đầu vào, để trống `box_id` và ghi vị trí trong bằng chứng.
+4. Kiểm, sửa và ghi audit, sau đó **Save**, xuất snapshot lượt mình và tạo backup mới cho người tiếp theo. K2 nhận bản đã qua K1. Vòng 2 bắt đầu từ backup K2 vòng 1 và áp dụng cổng QC theo lịch vòng 2. Giữ các CSV đầu vào đã bàn giao để kết quả audit truy ngược được.
+
+| Chặng L4 vòng 1 | Người gửi → Người nhận | Bộ bàn giao |
+| --- | --- | --- |
+| Tác giả → K1 | TD → TA | `L4_T_task_backup.zip` và `r1_L4_T.csv` đã có trên main |
+| K1 → K2 | TA → TB | `L4_K1_task_backup.zip`, `r1_L4_K1.csv` và audit lượt 2 |
+| K2 → hồ sơ vòng 1 | TB → nhóm | Backup K2 giữ riêng, `r1_L4_K2.csv` và audit lượt 3 |
 
 ## Bắt đầu phần việc của mình
 

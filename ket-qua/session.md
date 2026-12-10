@@ -45,4 +45,6 @@ python scripts/session.py local/frames.txt TA TB TC TD --round 2 --out ket-qua/s
 
 **L4 · Lượt tác giả.** Task 34 có đủ sáu frame và bảy ảnh camera mỗi frame. Bản r0 có 203 hộp PointPillars. Lượt tác giả xóa tổng cộng 101 hộp và bổ sung xe buýt ở `s03f29`. Lần rà cuối dùng các frame liền kề và ảnh chiếu LiDAR theo khoảng cách, xóa 6 hộp và chỉnh 5 hộp. Snapshot cập nhật có 103 hộp. Script mẫu còn cờ E3 ở hộp `9968`, frame `s05f09`. Đáy đã được chỉnh theo mặt đường LiDAR. Chiều dài còn chờ phân xử vì sedan gần che cụm điểm phía sau trong ảnh camera. [Bản r0](snapshots/r0_L4.csv) · [Snapshot sau lượt tác giả](snapshots/r1_L4_T.csv)
 
+**L4 · Bàn giao K1.** TA kiểm trên bản khôi phục Task 31, Job 35, loại 4 hộp E6 và xuất [snapshot K1](snapshots/r1_L4_K1.csv) với 99 hộp. Ca `s05f09`, ID gốc TD `9968`, giữ chiều dài 2,86 m trong K1. Ở K2, TB kiểm Top/Side để xác định cụm điểm phía sau thuộc cùng xe hay vật khác trước khi sửa chiều dài. Nếu vẫn thiếu bằng chứng, chuyển Coach phân xử.
+
 **Ghi khi chốt v1:** mã đề xuất được duyệt, thay đổi lịch/phạm vi, tên bốn snapshot K2 và mốc commit trước QC5. [Lệnh thực hành](../ngay-24/lab-24.md)
