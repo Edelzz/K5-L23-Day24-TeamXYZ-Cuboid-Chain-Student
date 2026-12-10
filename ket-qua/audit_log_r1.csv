@@ -27,3 +27,4 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L1,s05f40,4017,Car,TA,TB,2,E2,chinh,1,PL,Đáy hộp lệch mặt đường +0.44m vượt ngưỡng 0.30m (R-TH6057-04); đã dời nguyên hộp về ground_z=-1.71m
 1,L1,s05f40,4017,Car,TA,TB,2,E1,nang,1,PL,cam01 thấy rõ cửa hậu và đèn hậu xe van xanh cùng chiều -y nhưng yaw=94.1° quay ngược 180°
 1,L1,s05f40,4017,Car,TA,TB,2,E4,chinh,1,PL,cam01 cho thấy xe van chở hàng kín cửa không cửa sổ hành khách; theo R-TH6057-05 xếp lớp Truck
+1,L2,s02f07,14827,Car,TB,TC,2,E1,nang,0,T,"Yaw 264° ngược khoảng 180° so với 2 xe cùng làn (14819 yaw 72°, 14831 yaw 89°, lệch ngang <1,5 m); cam08 quá xa không thấy đèn hậu để xác nhận theo R-TH6057-03 nên chưa xoay, chờ phân xử"
